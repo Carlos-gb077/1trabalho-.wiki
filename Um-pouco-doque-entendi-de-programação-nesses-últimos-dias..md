@@ -1,0 +1,4 @@
+Welcome to the 1trabalho- wiki!
+Olá, tudo bem ? 
+Bom, entrei na programação a dois dias e venho me esforçando de la pra cá e aprendi a criar conta aqui msm no Github, sobre o mercado de trabalho nos dias de hj, oque preciso pra me profissionalizar e aprendi que nada é do dia pra noite ms em poucos meses pode ser possível depende apenas do meu interesse seguido do meu esforço. Resolvi me empenhar no ramo e investir meu tempo e trabalho na programação pra que em alguns meses...tlvz anos, eu possa estar nesse mercado de trabalho que hoje em dia é "o forte" mesmo com menos de 18 anos, meu esforço vai além de qualquer outro interesse meu e queria passar isso pra quem lê esse pequeno treco do meu começo como programador e obrigado se vc chegou até aqui e espero um dia poder estar trabalhando pra o/a senhor/@ 
+E não irá se arrepender ao ver os resultados 🙂 até mais 👋.
